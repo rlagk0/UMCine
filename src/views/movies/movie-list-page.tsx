@@ -34,7 +34,7 @@ export function MovieListPage() {
     return (
         <main className="mx-auto w-[calc(100%-48px)] max-w-[1420px] flex-1 py-[31px] pb-[110px]">
             <h1 className="mb-7 text-[38px] leading-[1.2] font-extrabold tracking-[-1.8px] text-[#17191f]">
-                영화 목록
+                지금 인기 있는 영화
             </h1>
 
             {/* 데이터를 가져오는 중인지, 오류가 발생했는지 순서대로 확인 */}
